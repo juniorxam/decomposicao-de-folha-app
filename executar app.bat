@@ -1,4 +1,5 @@
 @echo off
+cd /d "%~dp0"
 title Sistema de Tratamento de Dados - Ergon
 echo ===================================================
 echo   SISTEMA DE TRATAMENTO DE DADOS - ERGON
@@ -6,12 +7,15 @@ echo ===================================================
 echo.
 
 :: Verifica Python
-echo [1/4] Verificando Python...
+echo [1/3] Verificando Python...
 python --version >nul 2>&1
 if errorlevel 1 (
     echo ERRO: Python nao encontrado!
-    echo Instale o Python 3.10 ou superior.
+    echo.
+    echo Por favor, instale o Python 3.10 ou superior:
     echo https://www.python.org/downloads/
+    echo.
+    echo Lembre-se de marcar "Add Python to PATH" durante a instalacao.
     echo.
     pause
     exit /b 1
@@ -21,31 +25,37 @@ for /f "tokens=2" %%i in ('python --version 2^>^&1') do set PYTHON_VERSION=%%i
 echo Python %PYTHON_VERSION% encontrado!
 echo.
 
-:: Atualiza pip
-echo [2/4] Atualizando pip...
-python -m pip install --upgrade pip
-if errorlevel 1 (
-    echo AVISO: Nao foi possivel atualizar o pip.
-    echo Continuando com a versao instalada...
-)
-echo.
+:: Verifica bibliotecas
+echo [2/3] Verificando bibliotecas...
 
-:: Instala/atualiza todas as dependencias do projeto
-echo [3/4] Instalando dependencias do requirements.txt...
-python -m pip install -r requirements.txt
+python -c "import streamlit, pandas, openpyxl, xlsxwriter, dateutil, xlrd, plotly, reportlab" >nul 2>&1
 if errorlevel 1 (
+    echo Bibliotecas nao encontradas. Instalando...
     echo.
-    echo ERRO: Falha ao instalar as dependencias!
-    echo Verifique sua conexao com a internet e tente novamente.
+    echo Instalando bibliotecas necessarias...
+    echo Aguarde, isso pode levar alguns minutos...
     echo.
-    pause
-    exit /b 1
+
+    python -m pip install -r requirements.txt
+
+    if errorlevel 1 (
+        echo.
+        echo ERRO: Falha ao instalar as bibliotecas!
+        echo Tente executar como Administrador.
+        echo.
+        pause
+        exit /b 1
+    )
+
+    echo.
+    echo Bibliotecas instaladas com sucesso!
+) else (
+    echo Bibliotecas OK!
 )
-echo Dependencias instaladas com sucesso!
 echo.
 
 :: Executa o app
-echo [4/4] Iniciando aplicativo...
+echo [3/3] Iniciando aplicativo...
 echo.
 echo ===================================================
 echo   APLICATIVO INICIANDO...

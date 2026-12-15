@@ -1,0 +1,770 @@
+[
+  {
+    "cargo": "Administrador",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Administrador Hospitalar",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Almoxarife",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Analista em Controle de Zoonoses",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Analista em Desenvolvimento Social",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Analista em Saúde",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Analista em Tecnologia da Informação",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Analista I",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Analista II",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Analista III",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Analista Técnico-Administrativo",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Analista Técnico-Jurídico",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Arquiteto",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assistente Administrativo",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assistente de Serviços de Saúde",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assistente em Serviços de Saúde I",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assistente em Serviços de Saúde II",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assistente Especializado I",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assistente Especializado II",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assistente I",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assistente II",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assistente III",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assistente IV",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assistente Social",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Auditor em Saúde",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Auxiliar Administrativo",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Auxiliar de Enfermagem",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Auxiliar de Laboratório",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Auxiliar de Serviços de Saúde",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Auxiliar de Serviços Gerais",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Auxiliar em Serviços de Saúde I",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Auxiliar em Serviços de Saúde II",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Auxiliar II",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Auxiliar III",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Biblioteconomista",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Biólogo",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Biólogo em Saúde",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Biomédico",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Cirurgião Dentista",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Consultor Técnico",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Contador",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Coronel - QOS - Médico",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Economista",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Enfermeiro",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Enfermeiro do Trabalho",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Engenheiro Agrônomo",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Engenheiro Ambiental",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Engenheiro Clínico",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Engenheiro de Alimentos",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Engenheiro de Segurança do Trabalho",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Engenheiro Mecânico",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Engenheiro Sanitarista",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Estatístico",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Executivo em Saúde",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Extensionista Rural",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Farmacêutico",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Farmacêutico Bioquímico",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Farmacêutico-Bioquímico",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Físico",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Fisioterapeuta",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Fonoaudiólogo",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Geógrafo",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerontólogo",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gestor em Saúde",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gestor Público",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Inspetor de Recursos Naturais",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Inspetor de Serviços Fiscais",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Inspetor em Vigilância Sanitária",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Instrumentador Cirúrgico",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Médico",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Médico - RQE",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Médico do Trabalho",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Médico Veterinário",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Motorista",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Motorista de Ambulância",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Motorista de Representação",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Museólogo",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Nutricionista",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Operador de Máquinas",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Operador de Microcomputador",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Pedagogo",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Pensão Especial",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Perfusionista",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Pesquisador Docente em Saúde Pública",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Professor da Educação Básica",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Psicólogo",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Psicólogo Organizacional",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Técnico Eletricista",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Técnico em Contabilidade",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Técnico em Eletrônica",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Técnico em Enfermagem",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Técnico em Imobilização Ortopédica",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Técnico em Informática",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Técnico em Laboratório",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Técnico em Radiologia",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Técnico em Saneamento Ambiental",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Técnico em Segurança do Trabalho",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Terapeuta Ocupacional",
+    "tipo_de_bata": "Bata branca"
+  },
+  {
+    "cargo": "Assessor Comissionado II",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assessor Comissionado IV",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assessor Comissionado I",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assessor Comissionado III",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "REQUISITADO",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assessor Comissionado V",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assessor Especial V",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assessor Especial NATJus",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Estagiário Nível Superior",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor Administrativo e Financeiro de Unidade Porte 1",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor Administrativo e Financeiro de Unidade Porte 2",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assessor Comissionado de Apoio I",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor-Geral de Unidade Porte 1",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor-Geral de Unidade Porte 2",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assessor Comissionado de Apoio II",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assessor Especial II",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assessor Especial VI",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor-Geral de Unidade Porte 3",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assessor Especial IV",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assessor de Comunicação",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor de Integração Multiprof Hospitalar - Concentração II",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assessor de Gabinete III",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Auditor do SUS",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Corregedor da Saúde",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Defensor Dativo",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor Administrativo e Financeiro de Unidade Porte 3",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor de Análises de Contratos e Convênios",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor de Arquitetura e Engenharia dos Estabel de Saúde",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor de Assistência Farmacêutica",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor de Atenção Especializada",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor de Atenção Primária",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor de Compras",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor de Comunicação",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor de Contabilidade",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor de Contencioso",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor de Controle e Avaliação",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor de Execução Orçamentária e Financeira",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor de Gestão Profissional",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor de Instrumentos de Planej para Gestão do SUS",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor de Prevenção e Identificação Precoce de Deficiências",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor de Suprimentos Hospitalares",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor de Vigil de Doen Transmissíveis e Não-Transmissíveis",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor do Centro de Distribuição - CD",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Estagiário Nível Tecnico",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente Administrativo do LACEN-TO",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente Geral de Administração",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente Técnico do CER Estadual de Palmas",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente Técnico do Hemocentro Regional de Araguaína",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente Técnico do LACEN-TO",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente Técnico e Científico",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente da Rede de Prev, Diagnóstico e Tratamento do Câncer",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Atenção Odontológica a Pessoa com Deficiência",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Avaliação e Sistemas",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Contratos, Convênios e Acordos Internacionais",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Controle",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Controle de Estoques",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Cotação",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Engenharia Clinica",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Estudos e Projetos",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Gestão da Rede PCD",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Gestão de Pessoas",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Gestão do CER Estadual de Palmas",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Gestão do Hemocentro de Araguaína",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Imunização",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Monit de Indicadores e Análise de Desempenho",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Monitoramento e Aval de Atenção Primária",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Prestação de Contas",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Proc de Qualidade da Hemorrede do Tocantins",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Procedimentos Administrativos e Judiciais",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Regulação de Consultas e Exames",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Supervisão e Controle de Custos Hospitalares",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Transferências Fundo a Fundo",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Transporte",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Vigilância em Saúde Ambiental",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Áreas Estrat para os Cuidados Primários",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente do Núcleo de Demandas Judiciais",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente do Núcleo de Hemoterapia de Gurupi",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente do Serviço de Verificação de Óbitos - SVO",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente dos Ambulatórios de Hematologia do Estado",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Secretário da Comissão Intergestora Bipartite - CIB",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Secretário do Conselho Estadual de Saúde",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Superintendente da Hemorrede do Tocantins",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Superintendente da Rede de Cuid à Pes c Deficiência (RCPCD)",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Superintendente de Aquisição e Estratégias de Logística",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Superintendente de Assuntos Jurídicos",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Supervisor de Cartório",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Função Comissionada de Administração-FCA",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assessor Especial III",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Assessor de Gabinete I (DAS-3)",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor de Qualidade Hospitalar",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Diretor de Regulação",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Função Comissionada de Gestão do Estado do Tocantins",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Gerente de Laboratório de Entomologia",
+    "tipo_de_bata": "Bata cinza"
+  },
+  {
+    "cargo": "Presidente de Comissão Perm de Proced Discip e Sindicância",
+    "tipo_de_bata": "Bata cinza"
+  }
+]
