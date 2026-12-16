@@ -144,7 +144,7 @@ class ExcelFormatter:
     def _formatar_coluna_inteiro(worksheet, df, col, idx, formatos):
         """Formata coluna como inteiro"""
         for row_num in range(1, len(df) + 1):
-            valor = df.iloc[row_num - 1][col]
+            valor = df.iloc[row_num - 1, idx]
             if pd.isna(valor) or valor == '' or valor is None:
                 worksheet.write(row_num, idx, 'SEM INFORMACAO', formatos['text'])
             else:
@@ -157,7 +157,7 @@ class ExcelFormatter:
     def _formatar_coluna_texto(worksheet, df, col, idx, formatos):
         """Formata coluna como texto"""
         for row_num in range(1, len(df) + 1):
-            valor = df.iloc[row_num - 1][col]
+            valor = df.iloc[row_num - 1, idx]
             if pd.isna(valor) or valor == '' or valor is None:
                 worksheet.write(row_num, idx, 'SEM INFORMACAO', formatos['text'])
             else:
