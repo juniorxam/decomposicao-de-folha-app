@@ -100,10 +100,13 @@ class ExcelFormatter:
         # Formatando cada coluna
         for i, col in enumerate(df.columns):
             # Cabeçalho
-            worksheet.write(0, i, col, formatos['header'])
+            worksheet.write(0, i, str(col), formatos['header'])
 
-            # Largura
-            largura = max(df[col].astype(str).map(len).max() if len(df) > 0 else 0, len(col))
+            # Largura: use a posição da coluna para suportar nomes duplicados
+            # e valores heterogêneos sem depender de Series.map(len).
+            coluna = df.iloc[:, i]
+            maior_valor = max((len(str(valor)) for valor in coluna.tolist()), default=0)
+            largura = max(maior_valor, len(str(col)))
             worksheet.set_column(i, i, largura + 2, formatos['content'])
 
             # Formatação específica por tipo de coluna
@@ -128,7 +131,7 @@ class ExcelFormatter:
     def _formatar_coluna_moeda(worksheet, df, col, idx, formatos):
         """Formata coluna como moeda"""
         for row_num in range(1, len(df) + 1):
-            valor = df.iloc[row_num - 1][col]
+            valor = df.iloc[row_num - 1, idx]
             if pd.notna(valor) and valor != '' and valor is not None:
                 try:
                     worksheet.write_number(row_num, idx, float(valor), formatos['money'])
@@ -165,9 +168,11 @@ class ExcelFormatter:
         """Aplica formatação condicional"""
 
         # Situação salarial
-        if 'SITUACAO SALARIAL' in df.columns:
-            col_idx = df.columns.get_loc('SITUACAO SALARIAL')
-
+        colunas_situacao = [
+            i for i, nome in enumerate(df.columns)
+            if nome == 'SITUACAO SALARIAL'
+        ]
+        for col_idx in colunas_situacao:
             worksheet.conditional_format(1, col_idx, len(df), col_idx, {
                 'type': 'text', 'criteria': 'containing',
                 'value': 'ABAIXO DO MINIMO', 'format': formatos['red']
@@ -182,8 +187,11 @@ class ExcelFormatter:
             })
 
         # Servidor idoso
-        if 'SERVIDOR IDOSO' in df.columns:
-            col_idx = df.columns.get_loc('SERVIDOR IDOSO')
+        colunas_idoso = [
+            i for i, nome in enumerate(df.columns)
+            if nome == 'SERVIDOR IDOSO'
+        ]
+        for col_idx in colunas_idoso:
             worksheet.conditional_format(1, col_idx, len(df), col_idx, {
                 'type': 'text', 'criteria': 'containing',
                 'value': 'SIM', 'format': formatos['idoso']
