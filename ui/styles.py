@@ -29,7 +29,7 @@ CSS_CLARO = """
         text-align: center;
         margin-bottom: 2rem;
     }
-    
+
     /* ===== BOXES ===== */
     .success-box {
         background-color: #d4edda;
@@ -52,7 +52,7 @@ CSS_CLARO = """
         border-left: 4px solid #ffc107;
         margin: 1rem 0;
     }
-    
+
     /* ===== BOTÕES ===== */
     .stButton>button {
         width: 100%;
@@ -73,7 +73,7 @@ CSS_CLARO = """
     .stButton>button:active {
         transform: translateY(0);
     }
-    
+
     /* ===== UPLOAD ===== */
     .upload-section {
         background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
@@ -93,15 +93,17 @@ CSS_CLARO = """
         display: block;
         margin-bottom: 0.5rem;
     }
-    
+
     /* ===== MÉTRICAS / KPIs ===== */
     .kpi-grid {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 255px), 1fr));
         gap: 1rem;
         margin: 1rem 0;
     }
     .kpi-card {
+        container-type: inline-size;
+        min-width: 0;
         background: white;
         padding: 1.5rem 1rem;
         border-radius: 1rem;
@@ -127,6 +129,11 @@ CSS_CLARO = """
         line-height: 1.2;
         margin-bottom: 0.2rem;
     }
+    .kpi-card.kpi-teal .kpi-value {
+        font-size: min(2.2rem, 9.6cqi);
+        white-space: nowrap;
+        line-height: 2.64rem;
+    }
     .kpi-card .kpi-label {
         font-size: 0.85rem;
         color: #6c757d;
@@ -151,7 +158,7 @@ CSS_CLARO = """
         background: #e9ecef;
         color: #6c757d;
     }
-    
+
     /* Cores dos KPIs */
     .kpi-blue .kpi-value { color: #1E88E5; }
     .kpi-blue .kpi-icon { color: #1E88E5; }
@@ -165,7 +172,7 @@ CSS_CLARO = """
     .kpi-purple .kpi-icon { color: #7b1fa2; }
     .kpi-teal .kpi-value { color: #00897b; }
     .kpi-teal .kpi-icon { color: #00897b; }
-    
+
     /* ===== FILTROS ===== */
     .filter-section {
         background: #f8f9fa;
@@ -180,7 +187,7 @@ CSS_CLARO = """
         margin-bottom: 1rem;
         font-size: 1.1rem;
     }
-    
+
     /* ===== COLUNAS ===== */
     .column-selector {
         background: #f8f9fa;
@@ -210,7 +217,7 @@ CSS_CLARO = """
     .column-selector label:hover {
         background: #e9ecef;
     }
-    
+
     /* ===== TABS ===== */
     .stTabs [data-baseweb="tab-list"] {
         gap: 0.5rem;
@@ -229,17 +236,17 @@ CSS_CLARO = """
         color: white;
         box-shadow: 0 2px 8px rgba(30, 136, 229, 0.3);
     }
-    
+
     /* ===== FOOTER ===== */
     .footer {
         text-align: center;
-        color: #adb5bd;
+        color: #596579;
         font-size: 0.8rem;
         margin-top: 3rem;
         padding: 1.5rem;
         border-top: 1px solid #e9ecef;
     }
-    
+
     /* ===== SIDEBAR ===== */
     .sidebar-info {
         background: white;
@@ -269,7 +276,7 @@ CSS_CLARO = """
         font-weight: 600;
         color: #212529;
     }
-    
+
     /* ===== BADGES ===== */
     .badge {
         display: inline-block;
@@ -294,7 +301,7 @@ CSS_CLARO = """
         background: #fff3cd;
         color: #ffc107;
     }
-    
+
     /* ===== PROGRESS BAR ===== */
     .progress-container {
         background: #e9ecef;
@@ -309,7 +316,7 @@ CSS_CLARO = """
         background: linear-gradient(90deg, #1E88E5, #42a5f5);
         transition: width 1s ease;
     }
-    
+
     /* ===== STATUS ===== */
     .status-dot {
         display: inline-block;
@@ -327,11 +334,11 @@ CSS_CLARO = """
     .status-dot.yellow {
         background: #ffc107;
     }
-    
+
     /* ===== RESPONSIVE ===== */
     @media (max-width: 600px) {
         .kpi-grid {
-            grid-template-columns: repeat(2, 1fr);
+            grid-template-columns: minmax(0, 1fr);
         }
         .main-header {
             font-size: 1.8rem;
@@ -353,7 +360,7 @@ CSS_ESCURO = """
     .stApp > header:after {
         background: none !important;
     }
-    
+
     /* ===== MAIN ===== */
     .main-header {
         font-size: 2.5rem;
@@ -375,7 +382,7 @@ CSS_ESCURO = """
         text-align: center;
         margin-bottom: 2rem;
     }
-    
+
     /* ===== BOXES ===== */
     .success-box {
         background-color: #1a3a2a;
@@ -401,7 +408,7 @@ CSS_ESCURO = """
         margin: 1rem 0;
         color: #f0d8a8;
     }
-    
+
     /* ===== BOTÕES ===== */
     .stButton>button {
         width: 100%;
@@ -419,7 +426,7 @@ CSS_ESCURO = """
         transform: translateY(-2px);
         box-shadow: 0 4px 12px rgba(30, 136, 229, 0.3);
     }
-    
+
     /* ===== UPLOAD ===== */
     .upload-section {
         background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
@@ -440,15 +447,17 @@ CSS_ESCURO = """
         display: block;
         margin-bottom: 0.5rem;
     }
-    
+
     /* ===== KPI CARDS ===== */
     .kpi-grid {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 255px), 1fr));
         gap: 1rem;
         margin: 1rem 0;
     }
     .kpi-card {
+        container-type: inline-size;
+        min-width: 0;
         background: #1a1a2e;
         padding: 1.5rem 1rem;
         border-radius: 1rem;
@@ -474,6 +483,11 @@ CSS_ESCURO = """
         line-height: 1.2;
         margin-bottom: 0.2rem;
     }
+    .kpi-card.kpi-teal .kpi-value {
+        font-size: min(2.2rem, 9.6cqi);
+        white-space: nowrap;
+        line-height: 2.64rem;
+    }
     .kpi-card .kpi-label {
         font-size: 0.85rem;
         color: #9e9e9e;
@@ -498,7 +512,7 @@ CSS_ESCURO = """
         background: #2a2a2a;
         color: #9e9e9e;
     }
-    
+
     /* Cores dos KPIs no tema escuro */
     .kpi-blue .kpi-value { color: #4FC3F7; }
     .kpi-blue .kpi-icon { color: #4FC3F7; }
@@ -512,7 +526,7 @@ CSS_ESCURO = """
     .kpi-purple .kpi-icon { color: #ab47bc; }
     .kpi-teal .kpi-value { color: #26a69a; }
     .kpi-teal .kpi-icon { color: #26a69a; }
-    
+
     /* ===== FILTROS ===== */
     .filter-section {
         background: #1a1a2e;
@@ -528,7 +542,7 @@ CSS_ESCURO = """
         margin-bottom: 1rem;
         font-size: 1.1rem;
     }
-    
+
     /* ===== COLUNAS ===== */
     .column-selector {
         background: #1a1a2e;
@@ -560,7 +574,7 @@ CSS_ESCURO = """
     .column-selector label:hover {
         background: #2a2a4a;
     }
-    
+
     /* ===== TABS ===== */
     .stTabs [data-baseweb="tab-list"] {
         gap: 0.5rem;
@@ -580,17 +594,17 @@ CSS_ESCURO = """
         color: white !important;
         box-shadow: 0 2px 8px rgba(30, 136, 229, 0.3);
     }
-    
+
     /* ===== FOOTER ===== */
     .footer {
         text-align: center;
-        color: #4a4a6a;
+        color: #bcc6d5;
         font-size: 0.8rem;
         margin-top: 3rem;
         padding: 1.5rem;
         border-top: 1px solid #2a2a4a;
     }
-    
+
     /* ===== SIDEBAR ===== */
     .sidebar-info {
         background: #1a1a2e;
@@ -622,7 +636,7 @@ CSS_ESCURO = """
         font-weight: 600;
         color: #e0e0e0;
     }
-    
+
     /* ===== BADGES ===== */
     .badge {
         display: inline-block;
@@ -647,7 +661,7 @@ CSS_ESCURO = """
         background: #3a2a1a;
         color: #ffa726;
     }
-    
+
     /* ===== PROGRESS BAR ===== */
     .progress-container {
         background: #2a2a4a;
@@ -662,7 +676,7 @@ CSS_ESCURO = """
         background: linear-gradient(90deg, #1E88E5, #4FC3F7);
         transition: width 1s ease;
     }
-    
+
     /* ===== STATUS ===== */
     .status-dot {
         display: inline-block;
@@ -680,7 +694,7 @@ CSS_ESCURO = """
     .status-dot.yellow {
         background: #ffa726;
     }
-    
+
     /* ===== SELECTBOX, INPUTS ===== */
     .stSelectbox > div > div {
         background-color: #1a1a2e !important;
@@ -695,7 +709,7 @@ CSS_ESCURO = """
     .stTextInput > div > div > input:focus {
         border-color: #4FC3F7 !important;
     }
-    
+
     /* ===== DATAFRAME ===== */
     .stDataFrame {
         background: #1a1a2e !important;
@@ -703,7 +717,7 @@ CSS_ESCURO = """
     .stDataFrame > div {
         background: #1a1a2e !important;
     }
-    
+
     /* ===== METRIC ===== */
     [data-testid="metric-container"] {
         background: #1a1a2e !important;
@@ -717,11 +731,11 @@ CSS_ESCURO = """
     [data-testid="metric-container"] [data-testid="metric-value"] {
         color: #e0e0e0 !important;
     }
-    
+
     /* ===== RESPONSIVE ===== */
     @media (max-width: 600px) {
         .kpi-grid {
-            grid-template-columns: repeat(2, 1fr);
+            grid-template-columns: minmax(0, 1fr);
         }
         .main-header {
             font-size: 1.8rem;
@@ -734,7 +748,7 @@ CSS_ESCURO = """
 def aplicar_estilos():
     """Aplica os estilos CSS à página baseado no tema"""
     tema = st.session_state.get('tema', 'claro')
-    
+
     if tema == 'escuro':
         st.markdown(CSS_ESCURO, unsafe_allow_html=True)
         # Configuração adicional para tema escuro no Streamlit

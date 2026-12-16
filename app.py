@@ -16,7 +16,7 @@ def main():
         layout="wide",
         initial_sidebar_state="expanded"
     )
-    
+
     # Renderizar página
     page = MainPage()
     page.render()
